@@ -1,8 +1,6 @@
 # Nicoly Ferreira
 
-Estudante de Análise e Desenvolvimento de Sistemas, interessada em tecnologia, dados e desenvolvimento.
-
-Tenho usado meus projetos para colocar em prática o que aprendo na faculdade e também para experimentar novas ideias por conta própria.
+Estudante de Análise e Desenvolvimento de Sistemas, com interesse em tecnologia, dados, desenvolvimento e experiência do usuário.
 
 ## Atualmente estudando
 
