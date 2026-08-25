@@ -1,13 +1,12 @@
 # Nicoly Ferreira
 
-Estudante de Análise e Desenvolvimento de Sistemas, com interesse em tecnologia, dados, desenvolvimento e experiência do usuário.
+Estudante de Análise e Desenvolvimento de Sistemas, interessada em tecnologia, dados e desenvolvimento.
 
 ## Atualmente estudando
 
 - Python
 - Desenvolvimento Web
 - Banco de Dados
-- UX Design
 - Lógica de programação
 
 ## Projetos
