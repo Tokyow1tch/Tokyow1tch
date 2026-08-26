@@ -6,7 +6,7 @@ Estudante de Análise e Desenvolvimento de Sistemas, interessada em tecnologia, 
 
 - Python
 - Desenvolvimento Web
-- Banco de Dados
+- Banco de Dados | SQL 
 - Lógica de programação
 
 ## Projetos
