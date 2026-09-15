@@ -1,28 +1,31 @@
 # Nicoly Ferreira
 
-Estudante de Análise e Desenvolvimento de Sistemas, interessada em tecnologia, dados e desenvolvimento.
+Estudante de Análise e Desenvolvimento de Sistemas na PUCPR, construindo minha base em tecnologia, programação e banco de dados.
 
 ## Atualmente estudando
 
 - Python
+- Banco de Dados e SQL
+- Lógica de Programação
 - Desenvolvimento Web
-- Banco de Dados | SQL 
-- Lógica de programação
+- Fundamentos de UX/UI
 
-## Projetos
+## Projeto em destaque
 
 ### Gestor de Filmes
-Projeto desenvolvido em Python para praticar lógica de programação e persistência de dados utilizando JSON.
 
-### Mini Games
-Pequenos projetos interativos criados para experimentar JavaScript, manipulação do DOM, eventos e animações.
+Projeto em Python desenvolvido para praticar lógica de programação, funções, estruturas condicionais e de repetição, além de armazenamento de dados utilizando JSON.
 
-### Portfólio Pessoal
-Meu portfólio principal, onde reúno minha trajetória, habilidades e projetos.
-
-### Portfólio Prismático
-Uma versão mais criativa do meu portfólio, criada para experimentar animações, efeitos visuais e interações.
+O sistema permite cadastrar, listar, buscar, editar e organizar filmes pelo terminal.
 
 ## Sobre meus estudos
 
-Ainda estou explorando diferentes áreas da tecnologia e construindo minha base. Gosto de transformar o que estou aprendendo em pequenos projetos e acompanhar minha evolução por meio deles.
+Ainda estou construindo minha base e explorando diferentes áreas da tecnologia.
+
+Gosto de transformar o que aprendo em pequenos projetos práticos e acompanhar minha evolução por meio deles.
+
+Busco compreender o que estou desenvolvendo e utilizar ferramentas de apoio, incluindo inteligência artificial, como suporte para pesquisa, aprendizado, revisão e resolução de dúvidas.
+
+## Objetivo
+
+Quero continuar evoluindo tecnicamente, fortalecer meus conhecimentos e conquistar minha primeira oportunidade profissional na área de tecnologia.
