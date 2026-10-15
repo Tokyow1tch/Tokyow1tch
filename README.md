@@ -9,6 +9,9 @@ Estudante de Análise e Desenvolvimento de Sistemas na PUCPR, construindo minha 
 - Lógica de Programação
 - Desenvolvimento Web
 - Fundamentos de UX/UI
+- HTML
+- CSS
+- JavaScript
 
 ## Projeto em destaque
 
