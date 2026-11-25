@@ -1,3 +1,8 @@
+<div align="center">
+  <img src="banner-github.png" alt="Nicoly Ferreira — Análise e Desenvolvimento de Sistemas" width="100%">
+</div>
+
+<br>
 # Nicoly Ferreira
 
 **Estudante de Análise e Desenvolvimento de Sistemas | PUCPR**
