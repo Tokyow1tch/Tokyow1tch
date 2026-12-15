@@ -28,6 +28,16 @@ class Nicoly:
     stack = ["Python", "SQL", "JavaScript"]
 ```
 
+## ⭐ Projeto em destaque
+
+### [GameZone](https://github.com/Tokyow1tch/gamezone-pucpr)
+
+Projeto acadêmico de desenvolvimento web utilizando HTML, CSS e JavaScript, com uso de SQL e banco de dados.
+
+**Tecnologias:** `HTML` `CSS` `JavaScript` `SQL`
+
+👉 [Ver o repositório no GitHub](https://github.com/Tokyow1tch/gamezone-pucpr)
+
 ## 🛠️ Tecnologias
 
 | Área | Tecnologias |
@@ -38,7 +48,7 @@ class Nicoly:
 | Ferramentas de atendimento | `Zendesk` `Salesforce (CRM)` |
 | Em estudo | `Power BI` `UX/UI` |
 
-## 🚀 Projetos
+## 🚀 Outros projetos
 
 ### 🎬 [Gestor de Filmes](https://github.com/Tokyow1tch/gestor-filmes-cl)
 
@@ -49,12 +59,6 @@ Sistema de terminal em Python para cadastrar, listar, buscar e editar filmes, co
 <!--
 Descomente cada bloco abaixo quando o repositório estiver publicado,
 e troque LINK_DO_REPOSITORIO pelo endereço dele.
-
-### 🎮 [GameZone](LINK_DO_REPOSITORIO)
-
-Projeto acadêmico de desenvolvimento web utilizando HTML, CSS e JavaScript.
-
-**Tecnologias:** `HTML` `CSS` `JavaScript`
 
 ### 🎸 [Banditos CWB](LINK_DO_REPOSITORIO)
 
